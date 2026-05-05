@@ -4,6 +4,7 @@ C dilinde Mini Shell (Komut yorumlayıcı)
 Bu proje, 4 haftalık yoğunlaştırılmış eğitim planımın (Pointer ustalığı, Veri Yapıları, Dosya İşlemleri) 30. gün final çıktısıdır. Temel amacı, C dilinde bellek yönetimini ve fonksiyon göstericilerini (function pointers) kullanarak esnek bir komut işleme mekanizması oluşturmak.  
 
 Özellikler
+
 Dispatch Table Mantığı: if-else veya switch-case blokları kullanmadan, komutları fonksiyon göstericileri üzerinden dinamik olarak çalıştırır.
 
 Dinamik Argüman Desteği: Komutlar sınırsız (dizi boyutu kadar) argüman alabilir.
@@ -11,6 +12,7 @@ Dinamik Argüman Desteği: Komutlar sınırsız (dizi boyutu kadar) argüman ala
 Modüler Yapı: Yeni komutlar (çarpma, bölme vb.) tabloya tek satırla eklenebilir.
 
 Kullanılan Teknikler
+
 Function Pointers: Komut ve fonksiyon eşleşmesi için.
 
 String Parsing: strtok ile komut satırı ayrıştırma.
